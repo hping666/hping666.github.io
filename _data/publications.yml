@@ -1,0 +1,265 @@
+# Publications shown on the homepage, newest first (edit here; thumbnails live in images/pubs/).
+# selected: true -> also listed under Selected Publications on the About page. * = equal contribution.
+- key: diffrtl
+  title: 'DiffRTL: Differential Reward Models for Synthesis-Efficient Reinforcement Learning of RTL Optimizers'
+  authors: Heng Ping, Zeyue Zhang
+  venue: Under review
+  year: 2026
+  selected: true
+  thumb: /images/pubs/diffrtl.png
+  equal: false
+  code: https://github.com/hping666/DiffRTL
+- key: remmoa
+  title: 'ReM-MoA: Reasoning Memory Sustains Mixture-of-Agents Scaling'
+  authors: Heng Ping, Arijit Bhattacharjee, Peiyu Zhang, Shixuan Li, Wei Yang, Ali Jannesari, Nesreen K. Ahmed, Paul Bogdan
+  venue: Under review
+  year: 2026
+  selected: true
+  thumb: /images/pubs/remmoa.png
+  equal: false
+  paper: https://arxiv.org/abs/2606.24437
+  bibtex: |-
+    @article{ping2026remmoa,
+      title={ReM-MoA: Reasoning Memory Sustains Mixture-of-Agents Scaling},
+      author={Heng Ping and Arijit Bhattacharjee and Peiyu Zhang and Shixuan Li and Wei Yang and Ali Jannesari and Nesreen K. Ahmed and Paul Bogdan},
+      journal={arXiv preprint arXiv:2606.24437},
+      year={2026}
+    }
+- key: coevo
+  title: 'COEVO: Co-Evolutionary Framework for Joint Functional Correctness and PPA Optimization in LLM-Based RTL Code Generation'
+  authors: Heng Ping, Peiyu Zhang, Shixuan Li, Wei Yang, Anzhe Cheng, Shukai Duan, Xiaole Zhang, Paul Bogdan
+  venue: IEEE/ACM International Conference on Computer-Aided Design (ICCAD), 2026
+  year: 2026
+  selected: true
+  thumb: /images/pubs/coevo.png
+  equal: false
+  paper: https://arxiv.org/abs/2604.15001
+  code: https://github.com/hping666/COEVO
+  bibtex: |-
+    @inproceedings{ping2026coevo,
+      title={COEVO: Co-Evolutionary Framework for Joint Functional Correctness and PPA Optimization in LLM-Based RTL Code Generation},
+      author={Heng Ping and Peiyu Zhang and Shixuan Li and Wei Yang and Anzhe Cheng and Shukai Duan and Xiaole Zhang and Paul Bogdan},
+      booktitle={Proceedings of the IEEE/ACM International Conference on Computer-Aided Design (ICCAD)},
+      year={2026},
+      doi={10.1145/3831252.3834264}
+    }
+- key: poet
+  title: 'POET: Power-Oriented Evolutionary Tuning for LLM-Based RTL PPA Optimization'
+  authors: Heng Ping, Peiyu Zhang, Zhenkun Wang, Shixuan Li, Anzhe Cheng, Wei Yang, Paul Bogdan, Shahin Nazarian
+  venue: Design, Automation and Test in Europe Conference (DATE), 2027
+  year: 2026
+  selected: true
+  thumb: /images/pubs/poet.png
+  equal: false
+  paper: https://arxiv.org/abs/2603.19333
+  bibtex: |-
+    @inproceedings{ping2027poet,
+      title={POET: Power-Oriented Evolutionary Tuning for LLM-Based RTL PPA Optimization},
+      author={Heng Ping and Peiyu Zhang and Zhenkun Wang and Shixuan Li and Anzhe Cheng and Wei Yang and Paul Bogdan and Shahin Nazarian},
+      booktitle={Design, Automation and Test in Europe Conference (DATE)},
+      year={2027}
+    }
+- key: verimoa
+  title: 'VeriMoA: A Mixture-of-Agents Framework for Spec-to-HDL Generation'
+  authors: Heng Ping, Arijit Bhattacharjee, Peiyu Zhang, Shixuan Li, Wei Yang, Anzhe Cheng, Xiaole Zhang, Jesse Thomason, Ali Jannesari, Nesreen K. Ahmed, Paul Bogdan
+  venue: Conference on Machine Learning and Systems (MLSys), 2026
+  year: 2026
+  selected: true
+  thumb: /images/pubs/verimoa.png
+  equal: false
+  paper: https://proceedings.mlsys.org/paper_files/paper/2026/file/cc8c6b9d89f7a898a29f58869b238e46-Paper-Conference.pdf
+  code: https://github.com/hping666/HDL_Generation
+  bibtex: |-
+    @inproceedings{ping2026verimoa,
+      title={VeriMoA: A Mixture-of-Agents Framework for Spec-to-HDL Generation},
+      author={Heng Ping and Arijit Bhattacharjee and Peiyu Zhang and Shixuan Li and Wei Yang and Anzhe Cheng and Xiaole Zhang and Jesse Thomason and Ali Jannesari and Nesreen K. Ahmed and Paul Bogdan},
+      booktitle={Proceedings of Machine Learning and Systems (MLSys)},
+      year={2026}
+    }
+- key: qgpm
+  title: Query-Guided RoPE Modulation for Lost-in-the-Middle Mitigation in Long-Context LLMs
+  authors: Peiyu Zhang*, Heng Ping*, Shinibali Bhattacharyya, Anwesan Pal, Nikos Kanakaris, Kevin Cheang, Shixuan Li, Wei Yang, Paul Bogdan
+  venue: Under review
+  year: 2026
+  selected: true
+  thumb: /images/pubs/qgpm.png
+  equal: true
+  paper: https://arxiv.org/abs/2611.09554
+  code: https://github.com/iZHpy/QGPM
+  bibtex: |-
+    @article{zhang2026qgpm,
+      title={Query-Guided RoPE Modulation for Lost-in-the-Middle Mitigation in Long-Context LLMs},
+      author={Peiyu Zhang and Heng Ping and Shinibali Bhattacharyya and Anwesan Pal and Nikos Kanakaris and Kevin Cheang and Shixuan Li and Wei Yang and Paul Bogdan},
+      journal={arXiv preprint arXiv:2611.09554},
+      year={2026}
+    }
+- key: optiml
+  title: 'OptiML: An End-to-End Framework for Program Synthesis and CUDA Kernel Optimization'
+  authors: Arijit Bhattacharjee, Heng Ping, Son Vu Le, Paul Bogdan, Nesreen K. Ahmed, Ali Jannesari
+  venue: arXiv preprint, 2026
+  year: 2026
+  selected: false
+  thumb: /images/pubs/optiml.png
+  equal: false
+  paper: https://arxiv.org/abs/2602.12305
+  bibtex: |-
+    @article{bhattacharjee2026optiml,
+      title={OptiML: An End-to-End Framework for Program Synthesis and CUDA Kernel Optimization},
+      author={Arijit Bhattacharjee and Heng Ping and Son Vu Le and Paul Bogdan and Nesreen K. Ahmed and Ali Jannesari},
+      journal={arXiv preprint arXiv:2602.12305},
+      year={2026}
+    }
+- key: hyperlabel
+  title: 'HyperLabel: Multi-Label Classification via Hypergraph-Based Label Correlation Modeling'
+  authors: Peiyu Zhang, Heng Ping, Nikos Kanakaris, Yucheng Zhao, Shixuan Li, Wei Yang, Xiongye Xiao, Paul Bogdan
+  venue: arXiv preprint, 2026
+  year: 2026
+  selected: false
+  thumb: /images/pubs/hyperlabel.png
+  equal: false
+  paper: https://arxiv.org/abs/2609.32276
+  code: https://github.com/iZHpy/Multi-label_hypergraph
+  bibtex: |-
+    @article{zhang2026hyperlabel,
+      title={HyperLabel: Multi-Label Classification via Hypergraph-Based Label Correlation Modeling},
+      author={Peiyu Zhang and Heng Ping and Nikos Kanakaris and Yucheng Zhao and Shixuan Li and Wei Yang and Xiongye Xiao and Paul Bogdan},
+      journal={arXiv preprint arXiv:2609.32276},
+      year={2026}
+    }
+- key: mihc
+  title: 'MIHC: Multi-View Interpretable Hypergraph Neural Networks with Information Bottleneck for Chip Congestion Prediction'
+  authors: Zeyue Zhang*, Heng Ping*, Peiyu Zhang, Nikos Kanakaris, Xiaoling Lu, Paul Bogdan, Xiongye Xiao
+  venue: Advances in Neural Information Processing Systems (NeurIPS), 2025
+  year: 2025
+  selected: true
+  thumb: /images/pubs/mihc.png
+  equal: true
+  paper: https://openreview.net/forum?id=YFQ0Xx5YlW
+  code: https://github.com/hping666/MIHC
+  bibtex: |-
+    @inproceedings{zhang2025mihc,
+      title={MIHC: Multi-View Interpretable Hypergraph Neural Networks with Information Bottleneck for Chip Congestion Prediction},
+      author={Zeyue Zhang and Heng Ping and Peiyu Zhang and Nikos Kanakaris and Xiaoling Lu and Paul Bogdan and Xiongye Xiao},
+      booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+      year={2025}
+    }
+- key: neuromfa
+  title: Neuron-based Multifractal Analysis of Neuron Interaction Dynamics in Large Models
+  authors: Xiongye Xiao*, Heng Ping*, Chenyu Zhou, Defu Cao, Yaxing Li, Yi-Zhuo Zhou, Shixuan Li, Nikos Kanakaris, Paul Bogdan
+  venue: International Conference on Learning Representations (ICLR), 2025
+  year: 2025
+  selected: true
+  thumb: /images/pubs/neuromfa.png
+  equal: true
+  paper: https://proceedings.iclr.cc/paper_files/paper/2025/hash/6158e152498f8d8b83d14388a7ec1963-Abstract-Conference.html
+  code: https://github.com/joshuaxiao98/Neuron_LLM
+  bibtex: |-
+    @inproceedings{xiao2025neuron,
+      title={Neuron-based Multifractal Analysis of Neuron Interaction Dynamics in Large Models},
+      author={Xiongye Xiao and Heng Ping and Chenyu Zhou and Defu Cao and Yaxing Li and Yi-Zhuo Zhou and Shixuan Li and Nikos Kanakaris and Paul Bogdan},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2025}
+    }
+- key: hdlcore
+  title: 'HDLCoRe: A Training-Free Framework for Mitigating Hallucinations in LLM-Generated HDL'
+  authors: Heng Ping*, Shixuan Li*, Peiyu Zhang*, Anzhe Cheng*, Shukai Duan*, Nikos Kanakaris, Xiongye Xiao, Wei Yang, Shahin Nazarian, Andrei Irimia, Paul Bogdan
+  venue: IEEE International Conference on LLM-Aided Design (ICLAD), 2025
+  year: 2025
+  selected: true
+  thumb: /images/pubs/hdlcore.png
+  equal: true
+  paper: https://arxiv.org/abs/2503.16528
+  bibtex: |-
+    @inproceedings{ping2025hdlcore,
+      title={HDLCoRe: A Training-Free Framework for Mitigating Hallucinations in LLM-Generated HDL},
+      author={Heng Ping and Shixuan Li and Peiyu Zhang and Anzhe Cheng and Shukai Duan and Nikos Kanakaris and Xiongye Xiao and Wei Yang and Shahin Nazarian and Andrei Irimia and Paul Bogdan},
+      booktitle={IEEE International Conference on LLM-Aided Design (ICLAD)},
+      year={2025}
+    }
+- key: natcomm
+  title: Spiking dynamics of individual neurons reflect changes in the structure and function of neuronal networks
+  authors: Ruochen Yang, Heng Ping, Xiongye Xiao, Roozbeh Kiani, Paul Bogdan
+  venue: Nature Communications, 2025
+  year: 2025
+  selected: false
+  thumb: /images/pubs/natcomm.png
+  equal: false
+  paper: https://www.nature.com/articles/s41467-025-62202-1
+  code: https://github.com/ruocheny/neuronal-networks-spiking
+  bibtex: |-
+    @article{yang2025spiking,
+      title={Spiking dynamics of individual neurons reflect changes in the structure and function of neuronal networks},
+      author={Ruochen Yang and Heng Ping and Xiongye Xiao and Roozbeh Kiani and Paul Bogdan},
+      journal={Nature Communications},
+      volume={16},
+      pages={6994},
+      year={2025},
+      doi={10.1038/s41467-025-62202-1}
+    }
+- key: www
+  title: Network-informed Prompt Engineering against Organized Astroturf Campaigns under Extreme Class Imbalance
+  authors: Nikos Kanakaris, Heng Ping, Xiongye Xiao, Nesreen K. Ahmed, Luca Luceri, Emilio Ferrara, Paul Bogdan
+  venue: Companion Proceedings of the ACM Web Conference (WWW Companion), 2025
+  year: 2025
+  selected: false
+  thumb: /images/pubs/www.png
+  equal: false
+  paper: https://doi.org/10.1145/3701716.3717539
+  bibtex: |-
+    @inproceedings{kanakaris2025network,
+      title={Network-informed Prompt Engineering against Organized Astroturf Campaigns under Extreme Class Imbalance},
+      author={Nikos Kanakaris and Heng Ping and Xiongye Xiao and Nesreen K. Ahmed and Luca Luceri and Emilio Ferrara and Paul Bogdan},
+      booktitle={Companion Proceedings of the ACM Web Conference 2025},
+      year={2025},
+      doi={10.1145/3701716.3717539}
+    }
+- key: h2gfm
+  title: 'H²GFM: Towards unifying Homogeneity and Heterogeneity on Text-Attributed Graphs'
+  authors: Trung-Kien Nguyen, Heng Ping, Shixuan Li, Peiyu Zhang, Nikos Kanakaris, Nicholas Kotov, Paul Bogdan
+  venue: arXiv preprint, 2025
+  year: 2025
+  selected: false
+  thumb: /images/pubs/h2gfm.png
+  equal: false
+  paper: https://arxiv.org/abs/2506.08298
+  bibtex: |-
+    @article{nguyen2025h2gfm,
+      title={H$^2$GFM: Towards unifying Homogeneity and Heterogeneity on Text-Attributed Graphs},
+      author={Trung-Kien Nguyen and Heng Ping and Shixuan Li and Peiyu Zhang and Nikos Kanakaris and Nicholas Kotov and Paul Bogdan},
+      journal={arXiv preprint arXiv:2506.08298},
+      year={2025}
+    }
+- key: hsdag
+  title: A Structure-Aware Framework for Learning Device Placements on Computation Graphs
+  authors: Shukai Duan*, Heng Ping*, Nikos Kanakaris*, Xiongye Xiao*, Panagiotis Kyriakis*, Nesreen K. Ahmed, Peiyu Zhang, Guixiang Ma, Mihai Capotă, Shahin Nazarian, Theodore L. Willke, Paul Bogdan
+  venue: Advances in Neural Information Processing Systems (NeurIPS), 2024
+  year: 2024
+  selected: true
+  thumb: /images/pubs/hsdag.png
+  equal: true
+  paper: https://openreview.net/forum?id=Kzno1r3Xef
+  code: https://github.com/hping666/HSDAG
+  bibtex: |-
+    @inproceedings{duan2024structure,
+      title={A Structure-Aware Framework for Learning Device Placements on Computation Graphs},
+      author={Shukai Duan and Heng Ping and Nikos Kanakaris and Xiongye Xiao and Panagiotis Kyriakis and Nesreen K. Ahmed and Peiyu Zhang and Guixiang Ma and Mihai Capotă and Shahin Nazarian and Theodore L. Willke and Paul Bogdan},
+      booktitle={Advances in Neural Information Processing Systems (NeurIPS)},
+      year={2024}
+    }
+- key: bwbpf
+  title: 'Unlocking Deep Learning: A BP-Free Approach for Parallel Block-Wise Training of Neural Networks'
+  authors: Anzhe Cheng*, Zhenkun Wang*, Chenzhong Yin*, Mingxi Cheng*, Heng Ping*, Xiongye Xiao, Shahin Nazarian, Paul Bogdan
+  venue: IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2024
+  year: 2024
+  selected: true
+  thumb: /images/pubs/bwbpf.png
+  equal: true
+  paper: https://arxiv.org/abs/2312.13311
+  code: https://github.com/Belis0811/BWBPF
+  bibtex: |-
+    @inproceedings{cheng2024unlocking,
+      title={Unlocking Deep Learning: A BP-Free Approach for Parallel Block-Wise Training of Neural Networks},
+      author={Anzhe Cheng and Zhenkun Wang and Chenzhong Yin and Mingxi Cheng and Heng Ping and Xiongye Xiao and Shahin Nazarian and Paul Bogdan},
+      booktitle={IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+      year={2024}
+    }

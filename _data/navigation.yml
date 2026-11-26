@@ -1,0 +1,13 @@
+# main links
+main:
+  - title: "About"
+    url: /
+
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Miscellanea"
+    url: /misc/
+
+  - title: "CV"
+    url: /files/Heng_Ping_CV.pdf

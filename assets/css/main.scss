@@ -1,0 +1,76 @@
+---
+---
+
+/*
+ * This file controls what is imported from /_sass
+ *
+ * Note that the files are processed in the order they are imported, so they are partly
+   sorted by the dependencies. Also, the first two lines of the file are required by Jekyll.
+ */
+
+@import
+    "vendor/breakpoint/breakpoint",
+
+    "themes",
+    "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
+    "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
+
+    "include/mixins",
+    "vendor/susy/susy",
+
+    "layout/reset",
+    "layout/base",
+
+    "include/utilities",
+    "layout/tables",
+    "layout/buttons",
+    "layout/notices",
+    "layout/masthead",
+    "layout/navigation",
+    "layout/footer",
+    "syntax",
+
+    "layout/forms",
+
+    "layout/page",
+    "layout/archive",
+    "layout/sidebar"
+;
+/* ---------- homepage additions (publication cards, news, education/experience rows) ---------- */
+.seeking { font-size: 0.95em; }
+.news-list { list-style: none; margin: 0.4em 0 0; padding: 0; font-size: 0.92em; }
+.news-list li { margin: 0 0 0.35em; padding-left: 6.6em; text-indent: -6.6em; }
+.news-date { display: inline-block; width: 4.6em; text-indent: 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.news-icon { display: inline-block; width: 2em; text-indent: 0; }
+.pub-note { font-size: 0.85em; color: var(--global-text-color-light); margin-bottom: 0.4em; }
+.pub-list { margin: 0.3em 0 1em; }
+.pub-item { display: flex; gap: 1.2em; align-items: flex-start; padding: 0.9em 0; border-bottom: 1px solid var(--global-border-color); }
+.pub-item:last-child { border-bottom: none; }
+.pub-thumb { flex: 0 0 34%; max-width: 270px; }
+.pub-thumb img { display: block; width: 100%; background: #fff; border: 1px solid var(--global-border-color); border-radius: 4px; padding: 3px; }
+.pub-body { flex: 1 1 auto; min-width: 0; font-size: 0.88em; line-height: 1.45; }
+.pub-title { font-weight: 700; }
+.pub-title a { text-decoration: none; }
+.pub-authors { margin-top: 0.25em; }
+.pub-venue { margin-top: 0.15em; font-style: italic; color: var(--global-text-color-light); }
+.pub-links { margin-top: 0.5em; display: flex; flex-wrap: wrap; gap: 0.45em; align-items: flex-start; }
+.pub-btn { display: inline-block; font-size: 0.85em; line-height: 1.5; padding: 0 0.65em; border: 1px solid var(--global-link-color); border-radius: 3px; color: var(--global-link-color); text-decoration: none !important; cursor: pointer; }
+.pub-btn:hover { background: var(--global-link-color); color: var(--global-bg-color) !important; }
+.pub-bib summary { list-style: none; }
+.pub-bib summary::-webkit-details-marker { display: none; }
+.pub-bib[open] { flex-basis: 100%; }
+.pub-bib pre { margin: 0.5em 0 0; padding: 0.6em 0.8em; font-size: 0.78em; white-space: pre-wrap; word-break: break-word;
+               background: var(--global-code-background-color); border-radius: 4px; }
+.exp-item { display: flex; gap: 1em; align-items: center; margin: 0.9em 0; }
+.exp-logo { width: 64px; height: 64px; flex: none; object-fit: contain; background: #fff; border-radius: 6px; }
+.exp-body { flex: 1 1 auto; font-size: 0.92em; }
+.exp-head { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0 1em; }
+.exp-date { font-style: italic; color: var(--global-text-color-light); }
+@media (max-width: 600px) {
+  .pub-item { flex-direction: column; gap: 0.6em; }
+  .pub-thumb { flex-basis: auto; width: 100%; max-width: 100%; }
+}
+/* footer at the end of the page instead of pinned over the content */
+.page__footer { position: static; }
+/* let long sidebar entries (e.g. the university name) wrap instead of being cut off */
+.author__urls li { white-space: normal; }

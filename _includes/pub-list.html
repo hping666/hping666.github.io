@@ -1,0 +1,22 @@
+{%- comment -%}
+  Publication list rendered from _data/publications.yml.
+  {% include pub-list.html selected=true %} shows only entries marked selected: true.
+{%- endcomment -%}
+<div class="pub-list">
+{%- for p in site.data.publications -%}
+{%- if include.selected and p.selected != true -%}{%- continue -%}{%- endif -%}
+<div class="pub-item" id="pub-{{ p.key }}">
+<div class="pub-thumb"><a href="{{ p.thumb | relative_url }}"><img src="{{ p.thumb | relative_url }}" alt="Overview figure: {{ p.title | split: ':' | first | escape }}" loading="lazy"></a></div>
+<div class="pub-body">
+<div class="pub-title">{% if p.paper %}<a href="{{ p.paper }}">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</div>
+<div class="pub-authors">{{ p.authors | replace: "Heng Ping", "<strong>Heng Ping</strong>" }}</div>
+<div class="pub-venue">{{ p.venue }}</div>
+<div class="pub-links">
+{%- if p.paper %}<a class="pub-btn" href="{{ p.paper }}">Paper</a>{% endif -%}
+{%- if p.code %}<a class="pub-btn" href="{{ p.code }}">Code</a>{% endif -%}
+{%- if p.bibtex %}<details class="pub-bib"><summary class="pub-btn">BibTeX</summary><pre>{{ p.bibtex | escape }}</pre></details>{% endif -%}
+</div>
+</div>
+</div>
+{%- endfor -%}
+</div>

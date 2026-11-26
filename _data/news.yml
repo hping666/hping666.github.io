@@ -1,0 +1,28 @@
+# News on the About page, newest first. Markdown is allowed in text.
+- date: '2026.11'
+  icon: 🎤
+  text: Presented **COEVO** at **ICCAD 2026** in San Jose, CA.
+- date: '2026.11'
+  icon: 🎉
+  text: '**POET** accepted to **DATE 2027**.'
+- date: '2026.05'
+  icon: 🎤
+  text: Presented **VeriMoA** at **MLSys 2026** in Bellevue, WA.
+- date: '2026.01'
+  icon: 🎉
+  text: '**VeriMoA** accepted to **MLSys 2026**.'
+- date: '2025.09'
+  icon: 🎉
+  text: '**MIHC** accepted to **NeurIPS 2025**.'
+- date: '2025.07'
+  icon: 📰
+  text: Our paper on neuronal spiking dynamics was published in **Nature Communications**.
+- date: '2025.06'
+  icon: 🎤
+  text: Presented **HDLCoRe** at **ICLAD 2025** at Stanford.
+- date: '2025.05'
+  icon: 💼
+  text: Joined **Meta GenAI** as a Research Scientist Intern.
+- date: '2025.01'
+  icon: 🎉
+  text: Our multifractal analysis of large models was accepted to **ICLR 2025**.
