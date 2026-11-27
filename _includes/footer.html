@@ -21,7 +21,7 @@
 
 {% if site.mapmyvisitors_id %}
 <div class="visitor-map">
-  <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d={{ site.mapmyvisitors_id }}&amp;cl=ffffff&amp;w=a"></script>
+  <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d={{ site.mapmyvisitors_id }}&amp;cl=ffffff&amp;w={{ site.mapmyvisitors_width | default: 220 }}"></script>
 </div>
 {% endif %}
 
