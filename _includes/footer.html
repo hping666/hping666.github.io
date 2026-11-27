@@ -19,12 +19,6 @@
 </div>
 {% endif %}
 
-{% if site.flagcounter_id %}
-<div class="visitor-map">
-  <a href="https://info.flagcounter.com/{{ site.flagcounter_id }}"><img src="https://s05.flagcounter.com/map/{{ site.flagcounter_id }}/size_s/txt_000000/border_CCCCCC/pageviews_0/viewers_0/flags_0/" alt="Flag Counter: visitors by country" width="{{ site.flagcounter_width | default: 240 }}"></a>
-</div>
-{% endif %}
-
 <div class="page__footer-copyright">
   &copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}, {{ site.data.ui-text[site.locale].powered_by | default: "Powered by" }} <a href="https://jekyllrb.com" rel="nofollow">Jekyll</a> &amp; <a href="https://github.com/academicpages/academicpages.github.io">AcademicPages</a>, a fork of <a href="https://mademistakes.com/work/minimal-mistakes-jekyll-theme/" rel="nofollow">Minimal Mistakes</a>.<br />
   Site last updated {{ "now" | date: '%Y-%m-%d' }}, <a href="/sitemap/" style="text-transform: uppercase;">{{ site.data.ui-text[site.locale].site_map | default: "Sitemap" }}</a>

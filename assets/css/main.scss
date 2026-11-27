@@ -72,9 +72,7 @@
 }
 /* footer at the end of the page instead of pinned over the content */
 .page__footer { position: static; }
-/* visitor map (Flag Counter) in the footer */
-.visitor-map { display: flex; justify-content: center; margin: 0.4em 0 1em; }
-.visitor-map a { max-width: 100%; }
-.visitor-map img { display: block; max-width: 100%; height: auto; }
+/* visitor map (MapMyVisitors) at the bottom of the About page, same layout as izhpy.github.io */
+.visitor-map { margin: 3em auto 0; text-align: center; }
 /* let long sidebar entries (e.g. the university name) wrap instead of being cut off */
 .author__urls li { white-space: normal; }

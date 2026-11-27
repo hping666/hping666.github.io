@@ -1,0 +1,9 @@
+{%- comment -%}
+  MapMyVisitors visitor map, included at the end of _pages/about.md.
+  Set mapmyvisitors_id / mapmyvisitors_width in _config.yml; remove the id to hide the map.
+{%- endcomment -%}
+{%- if site.mapmyvisitors_id -%}
+<div class="visitor-map">
+  <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d={{ site.mapmyvisitors_id }}&amp;cl=ffffff&amp;w={{ site.mapmyvisitors_width | default: 260 }}"></script>
+</div>
+{%- endif -%}
