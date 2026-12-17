@@ -3,27 +3,34 @@
 - key: diffrtl
   title: 'DiffRTL: Differential Reward Models for Synthesis-Efficient Reinforcement Learning of RTL Optimizers'
   authors: Heng Ping, Zeyue Zhang
-  venue: Under review
+  venue: International Conference on Learning Representations (ICLR), 2027
   year: 2026
   selected: true
   thumb: /images/pubs/diffrtl.png
   equal: false
   code: https://github.com/hping666/DiffRTL
+  bibtex: |-
+    @inproceedings{ping2027diffrtl,
+      title={DiffRTL: Differential Reward Models for Synthesis-Efficient Reinforcement Learning of RTL Optimizers},
+      author={Heng Ping and Zeyue Zhang},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2027}
+    }
 - key: remmoa
   title: 'ReM-MoA: Reasoning Memory Sustains Mixture-of-Agents Scaling'
   authors: Heng Ping, Arijit Bhattacharjee, Peiyu Zhang, Shixuan Li, Wei Yang, Ali Jannesari, Nesreen K. Ahmed, Paul Bogdan
-  venue: Under review
+  venue: International Conference on Learning Representations (ICLR), 2027
   year: 2026
   selected: true
   thumb: /images/pubs/remmoa.png
   equal: false
   paper: https://arxiv.org/abs/2606.24437
   bibtex: |-
-    @article{ping2026remmoa,
+    @inproceedings{ping2027remmoa,
       title={ReM-MoA: Reasoning Memory Sustains Mixture-of-Agents Scaling},
       author={Heng Ping and Arijit Bhattacharjee and Peiyu Zhang and Shixuan Li and Wei Yang and Ali Jannesari and Nesreen K. Ahmed and Paul Bogdan},
-      journal={arXiv preprint arXiv:2606.24437},
-      year={2026}
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2027}
     }
 - key: coevo
   title: 'COEVO: Co-Evolutionary Framework for Joint Functional Correctness and PPA Optimization in LLM-Based RTL Code Generation'

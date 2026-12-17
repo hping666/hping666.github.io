@@ -1,4 +1,7 @@
 # News on the About page, newest first. Markdown is allowed in text.
+- date: '2026.12'
+  icon: 🎉
+  text: '**ReM-MoA** and **DiffRTL** accepted to **ICLR 2027**.'
 - date: '2026.11'
   icon: 🎤
   text: Presented **COEVO** at **ICCAD 2026** in San Jose, CA.
